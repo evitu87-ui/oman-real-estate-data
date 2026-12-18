@@ -1,0 +1,30 @@
+# Oman Realty — open data
+
+> Oman real estate: off-plan projects, prices and communities. Catalogue of projects with starting prices, layouts, and previews of every article and page of oman-realty.com. Licence CC BY 4.0, credit Oman Realty with a link to https://oman-realty.com/.
+
+## Data
+- [projects.csv](https://raw.githubusercontent.com/evitu87-ui/oman-real-estate-data/main/data/projects.csv): Catalogue of new-build projects in Oman on oman-realty.com: developer, community, type, bedrooms, starting price, handover, payment plan
+- [layouts.csv](https://raw.githubusercontent.com/evitu87-ui/oman-real-estate-data/main/data/layouts.csv): Layouts by project: bedrooms, floor area in square metres, starting price where published
+- [communities.csv](https://raw.githubusercontent.com/evitu87-ui/oman-real-estate-data/main/data/communities.csv): Catalogue summary by communities: number of projects and range of starting prices
+- [developers.csv](https://raw.githubusercontent.com/evitu87-ui/oman-real-estate-data/main/data/developers.csv): Catalogue summary by developers: number of projects and range of starting prices
+- [property-types.csv](https://raw.githubusercontent.com/evitu87-ui/oman-real-estate-data/main/data/property-types.csv): Catalogue summary by property types: number of projects and range of starting prices
+
+## Web pages
+- [Projects](https://evitu87-ui.github.io/oman-real-estate-data/projects/): 111 pages
+- [Communities](https://evitu87-ui.github.io/oman-real-estate-data/communities/): 9 pages
+- [Developers](https://evitu87-ui.github.io/oman-real-estate-data/developers/): 9 pages
+- [Property types](https://evitu87-ui.github.io/oman-real-estate-data/types/): 6 pages
+- [Articles and guides](https://evitu87-ui.github.io/oman-real-estate-data/articles/): 46 pages
+- [Site pages](https://evitu87-ui.github.io/oman-real-estate-data/pages/): 10 pages
+- [Проекты](https://evitu87-ui.github.io/oman-real-estate-data/ru/projects/): 111 pages
+- [Комьюнити](https://evitu87-ui.github.io/oman-real-estate-data/ru/communities/): 9 pages
+- [Застройщики](https://evitu87-ui.github.io/oman-real-estate-data/ru/developers/): 9 pages
+- [Типы жилья](https://evitu87-ui.github.io/oman-real-estate-data/ru/types/): 6 pages
+- [Статьи и гайды](https://evitu87-ui.github.io/oman-real-estate-data/ru/articles/): 45 pages
+- [Страницы сайта](https://evitu87-ui.github.io/oman-real-estate-data/ru/pages/): 11 pages
+- [Atom feed of the latest articles](https://evitu87-ui.github.io/oman-real-estate-data/feed.xml)
+- [Sitemap](https://evitu87-ui.github.io/oman-real-estate-data/sitemap.xml)
+
+## Source site
+- [Oman Realty](https://oman-realty.com/)
+- [Oman Realty (Russian)](https://oman-realty.com/ru/)

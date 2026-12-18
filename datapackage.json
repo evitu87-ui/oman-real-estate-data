@@ -1,0 +1,204 @@
+{
+ "name": "oman-real-estate-data",
+ "title": "Oman real estate: off-plan projects, prices and communities",
+ "homepage": "https://oman-realty.com/",
+ "version": "2026-12-18",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Oman Realty",
+   "path": "https://oman-realty.com/",
+   "role": "publisher"
+  }
+ ],
+ "resources": [
+  {
+   "name": "projects",
+   "path": "data/projects.csv",
+   "format": "csv",
+   "description": "Catalogue of new-build projects in Oman on oman-realty.com: developer, community, type, bedrooms, starting price, handover, payment plan",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug"
+     },
+     {
+      "name": "name"
+     },
+     {
+      "name": "developer"
+     },
+     {
+      "name": "community"
+     },
+     {
+      "name": "property_type"
+     },
+     {
+      "name": "location"
+     },
+     {
+      "name": "bedrooms"
+     },
+     {
+      "name": "price_from_usd"
+     },
+     {
+      "name": "price_from_omr"
+     },
+     {
+      "name": "handover"
+     },
+     {
+      "name": "payment_plan"
+     },
+     {
+      "name": "layouts"
+     },
+     {
+      "name": "updated"
+     },
+     {
+      "name": "url"
+     },
+     {
+      "name": "url_ru"
+     }
+    ]
+   }
+  },
+  {
+   "name": "layouts",
+   "path": "data/layouts.csv",
+   "format": "csv",
+   "description": "Layouts by project: bedrooms, floor area in square metres, starting price where published",
+   "schema": {
+    "fields": [
+     {
+      "name": "project_slug"
+     },
+     {
+      "name": "project"
+     },
+     {
+      "name": "layout"
+     },
+     {
+      "name": "bedrooms"
+     },
+     {
+      "name": "size_sqm_min"
+     },
+     {
+      "name": "size_sqm_max"
+     },
+     {
+      "name": "price_from_usd"
+     },
+     {
+      "name": "url"
+     }
+    ]
+   }
+  },
+  {
+   "name": "communities",
+   "path": "data/communities.csv",
+   "format": "csv",
+   "description": "Catalogue summary by communities: number of projects and range of starting prices",
+   "schema": {
+    "fields": [
+     {
+      "name": "name"
+     },
+     {
+      "name": "projects"
+     },
+     {
+      "name": "projects_with_price"
+     },
+     {
+      "name": "lowest_price_from_usd"
+     },
+     {
+      "name": "median_price_from_usd"
+     },
+     {
+      "name": "highest_price_from_usd"
+     },
+     {
+      "name": "url"
+     }
+    ]
+   }
+  },
+  {
+   "name": "developers",
+   "path": "data/developers.csv",
+   "format": "csv",
+   "description": "Catalogue summary by developers: number of projects and range of starting prices",
+   "schema": {
+    "fields": [
+     {
+      "name": "name"
+     },
+     {
+      "name": "projects"
+     },
+     {
+      "name": "projects_with_price"
+     },
+     {
+      "name": "lowest_price_from_usd"
+     },
+     {
+      "name": "median_price_from_usd"
+     },
+     {
+      "name": "highest_price_from_usd"
+     },
+     {
+      "name": "url"
+     }
+    ]
+   }
+  },
+  {
+   "name": "property-types",
+   "path": "data/property-types.csv",
+   "format": "csv",
+   "description": "Catalogue summary by property types: number of projects and range of starting prices",
+   "schema": {
+    "fields": [
+     {
+      "name": "name"
+     },
+     {
+      "name": "projects"
+     },
+     {
+      "name": "projects_with_price"
+     },
+     {
+      "name": "lowest_price_from_usd"
+     },
+     {
+      "name": "median_price_from_usd"
+     },
+     {
+      "name": "highest_price_from_usd"
+     },
+     {
+      "name": "url"
+     }
+    ]
+   }
+  }
+ ]
+}
