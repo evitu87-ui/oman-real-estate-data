@@ -5,7 +5,7 @@ Open data from **[Oman Realty](https://oman-realty.com/)** — new-build project
 - **Catalogue:** 110 catalogue listings (projects and unit types) (80 with a published starting price, from $129,675 to $5,467,426)
 - **Layouts:** 238 rows with bedrooms, floor area and starting price where published
 - **Article previews:** 46 in English, 45 in Russian — title, date, short description, link. Full texts stay on oman-realty.com
-- **As of:** 2026-12-18 · **Licence:** [CC BY 4.0](LICENSE) — reuse freely, credit “Oman Realty” and link to https://oman-realty.com/
+- **As of:** 2026-12-21 · **Licence:** [CC BY 4.0](LICENSE) — reuse freely, credit “Oman Realty” and link to https://oman-realty.com/
 
 ## Data files
 
